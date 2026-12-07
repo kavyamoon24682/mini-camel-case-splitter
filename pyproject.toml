@@ -1,6 +1,6 @@
 [project]
 name = "mini-camel-case-splitter"
-version = "0.1.6"
+version = "0.1.7"
 requires-python = ">=3.10"
 dependencies = []
 readme = "README.md"
